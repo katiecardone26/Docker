@@ -1,0 +1,6 @@
+PRScsx/snpinfo_mult_1kg_hm3_b38 filter=lfs diff=lfs merge=lfs -text
+PRScsx/snpinfo_mult_ukbb_hm3_b38 filter=lfs diff=lfs merge=lfs -text
+PRScsx/snpinfo_mult_1kg_hm3_b37 filter=lfs diff=lfs merge=lfs -text
+PRScsx/snpinfo_mult_ukbb_hm3_b37 filter=lfs diff=lfs merge=lfs -text
+prscsx_plink2_score/snpinfo_mult_1kg_hm3_b38 filter=lfs diff=lfs merge=lfs -text
+prscsx_plink2_score/snpinfo_mult_ukbb_hm3_b38 filter=lfs diff=lfs merge=lfs -text
