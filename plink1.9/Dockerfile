@@ -8,9 +8,9 @@ RUN apt-get update \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/* \
     # install plink
-    && wget https://s3.amazonaws.com/plink1-assets/plink_linux_x86_64_20231211.zip \
-    && unzip plink_linux_x86_64_20231211.zip \
-    && rm -rf plink_linux_x86_64_20231211.zip \
+    && wget https://s3.amazonaws.com/plink1-assets/plink_linux_x86_64_20250819.zip \
+    && unzip plink_linux_x86_64_20250819.zip \
+    && rm -rf plink_linux_x86_64_20250819.zip \
     # move plink executable to $PATH
     && mv plink /usr/bin
    
